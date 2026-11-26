@@ -1,10 +1,10 @@
 {
-    "activeFile": "scripts/world/maps/dischamb_chamber7.tmx",
+    "activeFile": "scripts/world/maps/the_riverbed_west_of_quainton.tmx",
     "expandedProjectPaths": [
         "scripts/world/maps",
+        "scripts/world/tilesets",
         "scripts/world",
-        ".",
-        "scripts/world/tilesets"
+        "."
     ],
     "file.lastUsedOpenFilter": "All Files (*)",
     "fileStates": {
@@ -81,8 +81,8 @@
         "scripts/world/maps/dischamb_chamber7.tmx": {
             "expandedObjectLayers": [
                 5,
-                3,
-                4
+                4,
+                3
             ],
             "scale": 0.75,
             "selectedLayer": 3,
@@ -165,9 +165,9 @@
         },
         "scripts/world/maps/quainton_ruins.tmx": {
             "expandedObjectLayers": [
-                2,
                 4,
-                3
+                3,
+                2
             ],
             "scale": 1,
             "selectedLayer": 3,
@@ -226,8 +226,8 @@
             "scale": 1,
             "selectedLayer": 2,
             "viewCenter": {
-                "x": 1267.5,
-                "y": 239.5
+                "x": 847,
+                "y": 239
             }
         },
         "scripts/world/tilesets/bluish_cave.tsx": {
@@ -278,15 +278,15 @@
         "scripts/world/maps/entrance_chamber_4.tmx",
         "scripts/world/maps/dischamb_chamber6.tmx",
         "scripts/world/maps/dischamb_startingroom.tmx",
-        "scripts/world/maps/the_riverbed_west_of_quainton.tmx",
         "scripts/world/maps/dischamb_chamber7.tmx",
+        "scripts/world/maps/the_riverbed_west_of_quainton.tmx",
+        "scripts/world/maps/quainton_ruins.tmx",
         "scripts/world/maps/dischamb_chamber5.tmx",
         "scripts/world/maps/dischamb_chamber4.tmx",
         "scripts/world/maps/dischamb_chamber3.tmx",
         "scripts/world/maps/dischamb_chamber2.tmx",
         "scripts/world/maps/dischamb_chamber1.tmx",
-        "scripts/world/maps/starting_room.tmx",
-        "scripts/world/maps/quainton_ruins.tmx"
+        "scripts/world/maps/starting_room.tmx"
     ],
     "tileset.lastUsedExportFilter": "Lua files (*.lua)",
     "tileset.lastUsedFormat": "tsx",

@@ -14,7 +14,7 @@ function wave:onStart()
         local bullet = self:spawnBulletTo(Game.battle.arena.mask, "vinewhipbullet", x, y)
 
         Assets.playSound("bombfall")
-        self.timer:after(8 / 30, function()
+        self.timer:after(8 / 15, function()
             bullet.telegraph = false
 
             if x == Game.battle.arena.width + 200 then
