@@ -1,8 +1,8 @@
 {
     "activeFile": "scripts/world/maps/the_riverbed_west_of_quainton.tmx",
     "expandedProjectPaths": [
-        "scripts/world/maps",
         "scripts/world/tilesets",
+        "scripts/world/maps",
         "scripts/world",
         "."
     ],
@@ -80,15 +80,15 @@
         },
         "scripts/world/maps/dischamb_chamber7.tmx": {
             "expandedObjectLayers": [
+                3,
                 5,
-                4,
-                3
+                4
             ],
             "scale": 0.75,
             "selectedLayer": 3,
             "viewCenter": {
-                "x": 521.3333333333333,
-                "y": 442.66666666666663
+                "x": 800.6666666666667,
+                "y": 239.33333333333331
             }
         },
         "scripts/world/maps/dischamb_startingroom.tmx": {
@@ -219,8 +219,8 @@
         },
         "scripts/world/maps/the_riverbed_west_of_quainton.tmx": {
             "expandedObjectLayers": [
-                5,
                 7,
+                5,
                 6
             ],
             "scale": 1,
