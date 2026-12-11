@@ -10,7 +10,8 @@ THIS IS THE RESOURCE CREDITS FOR POCKET DARKNERS
 
 ~= ASSETS FOUND ON THE INTERNET =~
 
-- Kris dialogue sprites: Micabell on TSR
+- Old Kris dialogue sprites: Micabell on TSR
+- Kris dialogue sprites: Terabyte/RightAngle on TSR
 - Additional Susie dialogue sprites: Micabell on TSR
 - Battle name font: Q_wertyuiopLkjhgfdsa on TSR
 - Battle Text/Hud font: mariomakerr69420 on TSR
