@@ -2,8 +2,8 @@ return {
     starting_room = function(cutscene, event)
         cutscene:text("* The sign's text is faded.\n* All you can make out is...")
         cutscene:text("[font:timesnewroman, 1][voice:typenew][speed:0.5]* \"puzzles\"")
-        cutscene:text("* (You think about how Rouxls would probably love this place,", "skeptical_eyes", "kris")
-        cutscene:text("* based entirely off of this sign alone.)", "skeptical_eyes", "kris")
+        cutscene:text("* (You think about how Rouxls would probably love this place,", "cheek", "kris")
+        cutscene:text("* based entirely off of this sign alone.)", "cheek", "kris")
     end,
 
     entrance_chamber_1_1 = function(cutscene, event)
@@ -59,15 +59,15 @@ return {
         cutscene:text("[font:timesnewroman, 1][voice:typenew][speed:0.5]* The so-called oracle's final words were:")
         cutscene:text("[font:timesnewroman, 1][voice:typenew][speed:0.5]* \"Someday,[wait:5] two [color:yellow]HEROES[color:reset] will arrive.[wait:5] They will[sound:beep][wait:5] return the light to our darkened world.[wait:5] Until[sound:beep][wait:5] then,[wait:5] all we can do is wait.[wait:5].[wait:5].[wait:10] and hope.\"")
        cutscene:text("* Man,[wait:5] this got depressing fast...", "sad", "susie")
-        cutscene:text("* (You silently nod in agreement.)", "unnerved", "kris")
+        cutscene:text("* (You silently nod in agreement.)", "concern", "kris")
     end,
 
     entrance_chamber_4_drawing = function(cutscene, event)
         cutscene:text("* A cute drawing is painted onto the cliff face.")
         cutscene:text("* The paint is still wet.")
-        cutscene:text("* (That even in such a dismal place,[wait:5] a trace of happiness lingers...)", "concerned", "kris")
-        cutscene:text("* (One could say you're...", "empathetic", "kris")
-        cutscene:text("* Filled with determination,[wait:5] perhaps?)", "grateful", "kris")
+        cutscene:text("* (That even in such a dismal place,[wait:5] a trace of happiness lingers...)", "default", "kris")
+        cutscene:text("* (One could say you're...", "default", "kris")
+        cutscene:text("* Filled with determination,[wait:5] perhaps?)", "smile", "kris")
         cutscene:text("* (They're snickering to theirself again...?)", "nervous_smile", "susie")
     end,
 
@@ -92,7 +92,7 @@ return {
         cutscene:text("* Hey Quartz,[wait:5] why does this house look so much less...", "neutral_side", "susie")
         cutscene:text("* ...completely obliterated than the others?", "neutral", "susie")
         cutscene:text("* I dunno,[wait:5] I've never actually gone inside any of the abandoned houses.", "confused", "quartz")
-        cutscene:text("* (There's something unsettling about this one...)", "unnerved", "kris")
+        cutscene:text("* (There's something unsettling about this one...)", "concernvery", "kris")
     end,
 
     quainton_eevee_house = function(cutscene, event)

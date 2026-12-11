@@ -10,7 +10,7 @@ return {
         cutscene:text("* Where...[wait:10] [face:nervous_smile]are we right now?", "nervous_smile_side")
         local kris = cutscene:getCharacter("kris")
         cutscene:setSpeaker(kris)
-        cutscene:text("* (You are instantly reminded of the memes.)", "snicker")
+        cutscene:text("* (You are instantly reminded of the memes.)", "stifle")
         cutscene:setSpeaker(susie)
         Assets.playSound("wing")
         susie:setAnimation({ "exasperated_right"})
@@ -31,15 +31,15 @@ return {
         
         local choice = cutscene:choicer({"Now that you\nmention it...", "I don't\ndisagree", "You don't say"})
         if choice == 1 then
-        cutscene:text("* Now that you mention it...","sort_of_surprised_eyes", "kris")
+        cutscene:text("* Now that you mention it...","eloquent", "kris")
         Assets.playSound("wing")
         susie:setAnimation({ "exasperated_right"})
         cutscene:text("* What,[wait:5] you're telling me you JUST noticed?","nervous", "susie")
         elseif choice == 2 then
-        cutscene:text("* I don't...[wait:5] disagree.","intimidated", "kris")
+        cutscene:text("* I don't...[wait:5] disagree.","concern", "kris")
         cutscene:text("* So you noticed it too...","sus_nervous", "susie")
         elseif choice == 3 then
-        cutscene:text("* You don't say.","sarcastic_enthusiasm_eyes", "kris")
+        cutscene:text("* You don't say.","surprise", "kris")
         Assets.playSound("wing")
         susie:setAnimation({ "exasperated_right"})
         cutscene:text("* Hey,[wait:5] cut the sarcasm.","annoyed", "susie")
