@@ -352,8 +352,9 @@ return {
           visible = true,
           properties = {
             ["marker"] = "spawnfromsave",
-            ["text1"] = "* A familiar, yet unfamiliar location sprawls out before you.",
-            ["text2"] = "* You are filled with the power of lazy palette swappery."
+            ["text1"] = "* A familiar, yet unfamiliar location sprawls out in every direction.",
+            ["text2"] = "* Unless you're facing a wall, in which case, not in that direction specifically.",
+            ["text3"] = "* In any case, the power of lazy palette swappery shines within you."
           }
         },
         {

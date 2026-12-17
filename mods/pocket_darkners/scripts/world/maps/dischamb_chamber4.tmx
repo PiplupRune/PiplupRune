@@ -84,8 +84,9 @@
   <object id="17" name="savepoint" x="600" y="240">
    <properties>
     <property name="marker" value="spawnfromsave"/>
-    <property name="text1" value="* A familiar, yet unfamiliar location sprawls out before you."/>
-    <property name="text2" value="* You are filled with the power of lazy palette swappery."/>
+    <property name="text1" value="* A familiar, yet unfamiliar location sprawls out in every direction."/>
+    <property name="text2" value="* Unless you're facing a wall, in which case, not in that direction specifically."/>
+    <property name="text3" value="* In any case, the power of lazy palette swappery shines within you."/>
    </properties>
    <point/>
   </object>

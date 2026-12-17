@@ -80,9 +80,9 @@
         },
         "scripts/world/maps/dischamb_chamber7.tmx": {
             "expandedObjectLayers": [
-                3,
+                4,
                 5,
-                4
+                3
             ],
             "scale": 0.75,
             "selectedLayer": 3,
@@ -93,10 +93,10 @@
         },
         "scripts/world/maps/dischamb_startingroom.tmx": {
             "scale": 1,
-            "selectedLayer": 0,
+            "selectedLayer": 3,
             "viewCenter": {
-                "x": 420.5,
-                "y": 239.5
+                "x": 3311,
+                "y": 1337
             }
         },
         "scripts/world/maps/entrance_chamber_1.tmx": {
@@ -140,13 +140,13 @@
         },
         "scripts/world/maps/entrance_chamber_4.tmx": {
             "expandedObjectLayers": [
-                5,
-                4
+                4,
+                5
             ],
             "scale": 0.25,
             "selectedLayer": 4,
             "viewCenter": {
-                "x": 800,
+                "x": 990,
                 "y": 238
             }
         },
@@ -219,15 +219,15 @@
         },
         "scripts/world/maps/the_riverbed_west_of_quainton.tmx": {
             "expandedObjectLayers": [
-                7,
+                6,
                 5,
-                6
+                7
             ],
             "scale": 1,
             "selectedLayer": 2,
             "viewCenter": {
-                "x": 847,
-                "y": 239
+                "x": 1411,
+                "y": 573
             }
         },
         "scripts/world/tilesets/bluish_cave.tsx": {
